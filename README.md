@@ -16,3 +16,5 @@ The first time stage is in 5 minutes and give 15 free letters.
 If the crossword is too hard in the "http_client" module, the number in line 292, which is the first time stage in seconds, and the number in line 294, which is the number of free letters given, can be changed to help win the game faster.
 
 Once the game ends, click anywhere to return to the main menu and the game can be reset.
+
+This project was last updated in January 2026.
